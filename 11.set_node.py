@@ -3,6 +3,7 @@ import miney
 mt = miney.Minetest()
 
 # 플레이어의 현재 좌표를 읽습니다.
+# MineyPlayer는 minetest.conf의 name 값입니다. 다른 이름으로 접속했다면 mt.player["이름"] 또는 mt.player[0]으로 바꾸세요.
 pos = mt.player.MineyPlayer.position
 print(pos)
 

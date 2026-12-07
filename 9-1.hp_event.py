@@ -4,6 +4,7 @@ import miney
 # miney는 Minetest에서 파이썬 프로그래밍을 하기 위한 API입니다.
 mt = miney.Minetest()
 
+# MineyPlayer는 minetest.conf의 name 값입니다. 다른 이름으로 접속했다면 mt.player["이름"] 또는 mt.player[0]으로 바꾸세요.
 player = mt.player.MineyPlayer
 
 # 체력(hp) 바꾸기
